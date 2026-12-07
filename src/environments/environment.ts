@@ -1,6 +1,6 @@
 export const environment = {
   production: true,
-  // Ruta relativa: el servidor que publique el front debe redirigir /api al backend
-  apiUrl: '/api',
+  // Vacío porque los services ya agregan /api. El servidor que publique el front debe redirigir /api al backend
+  apiUrl: '',
   authSimulado: false,
 };
