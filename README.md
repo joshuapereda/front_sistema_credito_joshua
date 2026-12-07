@@ -69,7 +69,9 @@ La dirección del backend se define en `src/environments/`:
 | Archivo | Se usa en | `apiUrl` |
 |---|---|---|
 | `environment.development.ts` | `npm start` | `http://localhost:9600` |
-| `environment.ts` | `npm run build` | `/api` |
+| `environment.ts` | `npm run build` | vacío (rutas relativas) |
+
+En producción, el servidor que publique la aplicación debe redirigir `/api` al backend.
 
 ## Estructura
 
@@ -98,7 +100,3 @@ Cada módulo tiene sus rutas, páginas y servicios, y se carga solo cuando se us
 ## Documentación
 
 - [Historias de usuario](docs/historias-usuario.md)
-
-## Limitaciones conocidas
-
-- En la compilación de producción, `apiUrl` es `/api` y los servicios agregan otra vez `/api`. Para publicar la aplicación hay que corregir esa ruta.
